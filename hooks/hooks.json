@@ -1,0 +1,17 @@
+{
+  "description": "Trigger documentation validation agents after markdown files are written or edited in a downward project",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash $CLAUDE_PLUGIN_ROOT/hooks/scripts/post-write.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

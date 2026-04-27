@@ -1,0 +1,10 @@
+{
+  "name": "downward",
+  "version": "0.1.0",
+  "description": "Hierarchical documentation management for structured human-agent collaboration",
+  "author": {
+    "name": "yamatteo",
+    "email": "mbortolotto@fbk.eu"
+  },
+  "keywords": ["documentation", "hierarchy", "human-agent", "grounding"]
+}

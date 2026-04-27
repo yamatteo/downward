@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "downward": {
+      "command": "bash",
+      "args": ["-c", "uv run --project \"$CLAUDE_PLUGIN_ROOT\" python -m downward.mcp"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "downward"
+version = "0.1.0"
+description = "Hierarchical documentation management for structured human-agent collaboration"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mcp>=1.0",
+    "python-frontmatter>=1.0",
+]
+
+[project.scripts]
+downward = "downward.mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
